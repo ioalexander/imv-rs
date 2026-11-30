@@ -45,7 +45,9 @@ fn main() -> Result<(), eframe::Error> {
     log::info!("Starting image viewer with path: {}", image_path);
 
     let options = eframe::NativeOptions {
-        viewport: egui::ViewportBuilder::default().with_inner_size([800.0, 600.0]),
+        viewport: egui::ViewportBuilder::default()
+            .with_app_id("imv-rs")
+            .with_inner_size([800.0, 600.0]),
         ..Default::default()
     };
 
